@@ -1,0 +1,15 @@
+environment                       = "dev"
+aws_region                        = "us-east-1"
+ecs_cluster_name                  = "techo-dev-cluster"
+alb_arn_suffix                    = "app/techo-dev-alb/0000000000000001"
+rds_instance_identifier           = "techo-dev-postgres"
+log_retention_in_days             = 14
+alert_emails                      = ["alertas-dev@techo.test"]
+alb_5xx_threshold                 = 10
+alb_latency_p95_seconds_threshold = 2.0
+ecs_cpu_threshold                 = 85
+ecs_memory_threshold              = 85
+rds_cpu_threshold                 = 85
+rds_free_storage_bytes_threshold  = 2147483648
+rds_connections_threshold         = 100
+alarm_evaluation_periods          = 3

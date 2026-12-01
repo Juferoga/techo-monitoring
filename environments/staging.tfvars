@@ -1,0 +1,15 @@
+environment                       = "staging"
+aws_region                        = "us-east-1"
+ecs_cluster_name                  = "techo-staging-cluster"
+alb_arn_suffix                    = "app/techo-staging-alb/0000000000000002"
+rds_instance_identifier           = "techo-staging-postgres"
+log_retention_in_days             = 30
+alert_emails                      = ["alertas-staging@techo.test"]
+alb_5xx_threshold                 = 5
+alb_latency_p95_seconds_threshold = 1.5
+ecs_cpu_threshold                 = 80
+ecs_memory_threshold              = 80
+rds_cpu_threshold                 = 80
+rds_free_storage_bytes_threshold  = 5368709120
+rds_connections_threshold         = 150
+alarm_evaluation_periods          = 2

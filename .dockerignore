@@ -1,0 +1,7 @@
+*
+!main.tf
+!variables.tf
+!outputs.tf
+!versions.tf
+!environments/*.tfvars
+!modules/**/*.tf

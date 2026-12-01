@@ -1,0 +1,15 @@
+environment                       = "prod"
+aws_region                        = "us-east-1"
+ecs_cluster_name                  = "techo-prod-cluster"
+alb_arn_suffix                    = "app/techo-prod-alb/0000000000000003"
+rds_instance_identifier           = "techo-prod-postgres"
+log_retention_in_days             = 90
+alert_emails                      = ["alertas-prod@techo.test"]
+alb_5xx_threshold                 = 3
+alb_latency_p95_seconds_threshold = 1.0
+ecs_cpu_threshold                 = 75
+ecs_memory_threshold              = 75
+rds_cpu_threshold                 = 75
+rds_free_storage_bytes_threshold  = 10737418240
+rds_connections_threshold         = 200
+alarm_evaluation_periods          = 2
